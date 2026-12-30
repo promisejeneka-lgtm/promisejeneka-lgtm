@@ -29,7 +29,7 @@ I’m currently growing my skills in cloud data engineering and AI.
 | Project | What it covers |
 |---|---|
 | [**Reservoir Characterisation & Production Analytics**](https://github.com/promisejeneka-lgtm/Reservoir-Characterisation-and-Production-Analytics) | Six-page dashboard on production, pressure and water cut (synthetic data) |
-| **Refinery Process Performance & Production Analytics** | Four-page Power BI dashboard (synthetic data) |
+| [**Refinery Process Performance & Production Analytics**](https://github.com/promisejeneka-lgtm/Refinery-Process-Analytics-) | Four-page Power BI dashboard (synthetic data) |
 | [**Datheon Internship**](https://github.com/promisejeneka-lgtm/Datheon_Data_Analytics_-_Power_BI_Internship) | Data analysis tasks with Python |
 
 **Now building:** DrillMind AI, a drilling intelligence project
