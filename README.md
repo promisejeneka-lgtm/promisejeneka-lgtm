@@ -34,6 +34,7 @@ I’m currently growing my skills in cloud data engineering and AI, with the goa
 ![Pandas](https://img.shields.io/badge/Pandas-0B1F3A?style=flat-square&logo=pandas&logoColor=E8C468)
 ![Aspen HYSYS](https://img.shields.io/badge/Aspen_HYSYS_(basics)-1F4E79?style=flat-square)
 ![AutoCAD](https://img.shields.io/badge/AutoCAD-1F4E79?style=flat-square)
+![Google Colab](https://img.shields.io/badge/Google_Colab-0B1F3A?style=flat-square&logo=googlecolab&logoColor=E8C468)
 
 ## Certifications
 
